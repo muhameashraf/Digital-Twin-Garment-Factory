@@ -56,13 +56,6 @@ BottleneckGarmentTwin/
 │       ├── UILineChart.prefab
 │       └── UIColumnChart.prefab
 │
-├── PythonSimulation/                   # Offline data generation & model training
-│   ├── simulate_line.py                # Generates per-machine CSVs (26 columns)
-│   ├── inject_scenarios.py             # Injects 4 bottleneck scenarios with WIP cascade
-│   ├── train_lstm.py
-│   ├── train_isolation_forest.py
-│   ├── train_gnn.py
-│   └── export_onnx.py                  # Exports all models to ONNX format
 │
 └── README.md
 ```
