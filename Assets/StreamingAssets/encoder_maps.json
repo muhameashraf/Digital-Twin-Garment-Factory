@@ -1,0 +1,6 @@
+{
+  "experience_tier": {"junior": 0, "mid": 1, "senior": 2},
+  "machine_type": {"lockstitch": 0, "overlock": 1, "flatlock": 2, "button_sew": 3, "embroidery": 4},
+  "operation": {"sewing": 0, "cutting": 1, "finishing": 2, "inspection": 3, "packing": 4},
+  "predicted_bottleneck_operation": {"sewing": 0, "cutting": 1, "finishing": 2, "inspection": 3, "packing": 4}
+}

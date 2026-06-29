@@ -1,0 +1,5 @@
+{
+  "feature_names": ["age","experience_tier","experience_years","shift_duration_hr","hours_worked","fatigue_level","machine_type","seq","operation","smv","cy1","cy2","cy3","cy4","cy5","avg_cycle_min","target_units_hr","capacity_per_hr","efficiency_pct","error_count","defect_count","absenteeism_days","running_min_before","inflow_rate_units_hr","is_wip_pinch_point","hours_to_fill_buffer","predicted_bottleneck_seq","predicted_bottleneck_operation","bottleneck_capacity_per_hr","pct_of_shift_to_critical_backlog"],
+  "mean": [0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.00.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+  "scale": [1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]
+}

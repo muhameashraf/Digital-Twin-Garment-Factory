@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Scene_Bootstrapper.unity
+    guid: 55231b547a61ef84bbd19e5dd4d2a305
+  - enabled: 1
+    path: Assets/Scenes/Scene_MainMenu.unity
+    guid: 2d00905e8d69cb745b52d6a7a6a82e15
+  - enabled: 1
+    path: Assets/Scenes/Live_scene.unity
+    guid: 7a39933b73658c74398dbf0a1e3e2ba5
+  - enabled: 1
+    path: Assets/Scenes/Scene_DashBoard.unity
+    guid: 552bb0ec2d9386542aa2b66a9f48fa2b
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

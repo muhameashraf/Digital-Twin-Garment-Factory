@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # This .gitignore file should be placed at the root of your Unity project directory
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
@@ -104,3 +105,165 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+=======
+# ===========================
+# Unity Generated Files
+# ===========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ===========================
+# Unity Asset Meta Files
+# (only ignore if not using Unity Collaboration)
+# ===========================
+# !/Assets/**/*.meta  ? uncomment this line if you want to keep all metas
+
+# ===========================
+# Unity Cache & Crash Reports
+# ===========================
+/[Aa]ssets/AssetStoreTools*
+crashlytics-build.properties
+/.crashlytics
+/.diagtools
+
+# ===========================
+# Visual Studio / Rider IDE
+# ===========================
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj
+*.sln
+ExportedObj/
+*.snlx
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+*.code-workspace
+
+# ===========================
+# OS Generated
+# ===========================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.nfs*
+
+# ===========================
+# Python (Simulation & Training)
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+env/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# ===========================
+# Data Files (generated — do not commit raw CSVs)
+# ===========================
+PythonSimulation/data/
+PythonSimulation/output/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Exception: keep any sample/seed data you want versioned
+# !PythonSimulation/data/sample_seed.csv
+
+# ===========================
+# Trained Model Checkpoints
+# (commit only final exported .onnx files in Assets/Models/)
+# ===========================
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.ckpt
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# Exception: keep the exported ONNX models
+!Assets/Models/*.onnx
+!Assets/Models/*.onnx.meta
+
+# ===========================
+# MQTT / Config Secrets
+# (never commit broker credentials)
+# ===========================
+*.env
+config.local.*
+secrets.*
+broker_config.json
+mqtt_credentials.*
+
+# ===========================
+# Build Outputs
+# ===========================
+*.apk
+*.aab
+*.ipa
+*.exe
+*.app
+*.x86
+*.x86_64
+*.arm64
+
+# ===========================
+# Packaging
+# ===========================
+*.unitypackage
+*.zip
+*.tar.gz
+
+# ===========================
+# Logs & Reports
+# ===========================
+*.log
+*.stacktrace
+sysinfo.txt
+>>>>>>> 61dfc00 (..)
