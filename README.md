@@ -1,5 +1,7 @@
 # 🏭 Bottleneck Garment Twin
 
+![the digital twin](https://github.com/AbdelrhmanEladawy/bottleneck-garment-twin/blob/main/image/digital%20twin.png)
+
 > **Real-Time Predictive Digital Twin for Garment Factory Sewing Lines**  
 > NTI Digital Twin On-the-Job Training Program — Graduation Project  
 > Cairo University · Electronics & Communication Engineering
@@ -229,6 +231,8 @@ python export_onnx.py --output ../Assets/Models/
 ---
 
 ## 📊 Dashboard Features
+![dashboard](https://github.com/AbdelrhmanEladawy/bottleneck-garment-twin/blob/main/image/dashboard.png)
+
 
 | Component | Description |
 |---|---|
